@@ -1,0 +1,1 @@
+{\n  "name": "ecodoc",\n  "version": "1.0.0",\n  "description": "Ecodoc project",\n  "main": "index.js",\n  "dependencies": {\n    "jszip": "^3.10.1",\n    "file-saver": "^2.0.5"\n  }\n}
