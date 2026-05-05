@@ -1,0 +1,17 @@
+# Node.js
+node_modules/
+package-lock.json
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Operating System
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+/dist/
+/build/
+*.log
